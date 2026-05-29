@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Privacybeleid van Juf Julie — educatieve app voor kinderen van 3–8 jaar. AVG- en COPPA-conform." />
+  <title>Privacybeleid — Juf Julie</title>
+  <style>
+    :root {
+      --bg: #fff9f0;
+      --paper: #ffffff;
+      --text: #2d2d4e;
+      --muted: #5c5c7a;
+      --accent: #4ecdc4;
+      --accent-dark: #2a9d96;
+      --border: #e8e4dc;
+      --highlight: #fff4d6;
+      --max: 42rem;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    .skip {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      padding: 0.75rem 1rem;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      z-index: 100;
+    }
+    .skip:focus { left: 0.5rem; top: 0.5rem; }
+
+    header {
+      background: linear-gradient(135deg, #4ecdc4 0%, #ff6b6b 100%);
+      color: #fff;
+      padding: 2.5rem 1.25rem 2rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 0.35rem;
+      font-size: clamp(1.75rem, 5vw, 2.25rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      margin: 0;
+      opacity: 0.95;
+      font-size: 1.05rem;
+    }
+
+    .meta {
+      margin-top: 1rem;
+      font-size: 0.875rem;
+      opacity: 0.9;
+    }
+
+    main {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    nav.toc {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 2px 12px rgba(45, 45, 78, 0.06);
+    }
+
+    nav.toc h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+
+    nav.toc ol {
+      margin: 0;
+      padding-left: 1.25rem;
+    }
+
+    nav.toc li { margin: 0.35rem 0; }
+
+    nav.toc a {
+      color: var(--accent-dark);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav.toc a:hover { text-decoration: underline; }
+
+    article section {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 1.5rem 1.5rem 1.25rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 2px 12px rgba(45, 45, 78, 0.04);
+    }
+
+    article h2 {
+      margin: 0 0 0.85rem;
+      font-size: 1.25rem;
+      color: var(--text);
+      scroll-margin-top: 1rem;
+    }
+
+    article h3 {
+      margin: 1.25rem 0 0.5rem;
+      font-size: 1.05rem;
+    }
+
+    article p, article li { margin: 0.5rem 0; }
+
+    article ul, article ol {
+      margin: 0.5rem 0;
+      padding-left: 1.35rem;
+    }
+
+    .callout {
+      background: var(--highlight);
+      border-left: 4px solid #ffd166;
+      padding: 0.85rem 1rem;
+      border-radius: 0 0.5rem 0.5rem 0;
+      margin: 1rem 0;
+      font-size: 0.95rem;
+    }
+
+    .callout strong { display: block; margin-bottom: 0.25rem; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      margin: 0.75rem 0;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.55rem 0.65rem;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th { background: #f7f5f0; font-weight: 700; }
+
+    a { color: var(--accent-dark); }
+    a:hover { text-decoration: underline; }
+
+    footer {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 1.25rem 2.5rem;
+      text-align: center;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    @media print {
+      body { background: #fff; }
+      header { background: #4ecdc4; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      nav.toc, article section { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#inhoud">Ga naar inhoud</a>
+
+  <header>
+    <h1>Privacybeleid</h1>
+    <p>Juf Julie — educatieve app voor kinderen van 3–8 jaar</p>
+    <p class="meta">Versie 1.0 · Laatst bijgewerkt: 29 mei 2026 · Taal: Nederlands</p>
+  </header>
+
+  <main id="inhoud">
+    <nav class="toc" aria-label="Inhoudsopgave">
+      <h2>Inhoud</h2>
+      <ol>
+        <li><a href="#inleiding">Inleiding</a></li>
+        <li><a href="#verantwoordelijke">Wie is verantwoordelijk?</a></li>
+        <li><a href="#doelgroep">Voor wie is deze app?</a></li>
+        <li><a href="#gegevens">Welke gegevens verwerken wij?</a></li>
+        <li><a href="#opslag">Waar worden gegevens opgeslagen?</a></li>
+        <li><a href="#doeleinden">Doeleinden en rechtsgrond</a></li>
+        <li><a href="#ai">AI-tekenfeedback (opt-in)</a></li>
+        <li><a href="#spraak">Spraak en tekst-naar-spraak</a></li>
+        <li><a href="#derden">Delen met derden</a></li>
+        <li><a href="#geen-tracking">Geen reclame of marketingtracking</a></li>
+        <li><a href="#bewaring">Bewaartermijn</a></li>
+        <li><a href="#beveiliging">Beveiliging</a></li>
+        <li><a href="#rechten">Uw rechten als ouder</a></li>
+        <li><a href="#kinderen">Kinderen, COPPA en App Store Kids</a></li>
+        <li><a href="#doorgifte">Internationale doorgifte</a></li>
+        <li><a href="#cookies">Cookies en lokale opslag (web)</a></li>
+        <li><a href="#wijzigingen">Wijzigingen</a></li>
+        <li><a href="#contact">Contact en klachten</a></li>
+      </ol>
+    </nav>
+
+    <article>
+      <section id="inleiding">
+        <h2>1. Inleiding</h2>
+        <p>
+          Juf Julie is een Nederlandse educatieve app waarmee jonge kinderen (groep 1–4, circa 3–8 jaar)
+          spelenderwijs letters, cijfers en taal kunnen oefenen. Wij nemen de privacy van kinderen en
+          ouders zeer serieus.
+        </p>
+        <p>
+          In dit privacybeleid leggen wij uit welke persoonsgegevens wij verwerken, waarom wij dat doen,
+          hoe lang wij gegevens bewaren en welke rechten u heeft. Dit beleid is opgesteld in overeenstemming
+          met de Algemene Verordening Gegevensbescherming (AVG/GDPR) en met de principes van de Amerikaanse
+          Children's Online Privacy Protection Act (COPPA), voor zover van toepassing.
+        </p>
+        <div class="callout">
+          <strong>Samenvatting voor ouders</strong>
+          Geen reclame. Geen verkoop van gegevens. Geen openbare profielen. AI-functies staan standaard uit.
+          U kunt gegevens op elk moment verwijderen via het ouderportaal.
+        </div>
+      </section>
+
+      <section id="verantwoordelijke">
+        <h2>2. Wie is verantwoordelijk?</h2>
+        <p>
+          <strong>Verantwoordelijke voor de verwerking:</strong><br />
+          Juf Julie<br />
+          E-mail: <a href="mailto:privacy@juf-julie.nl">privacy@juf-julie.nl</a>
+        </p>
+        <p>
+          Voor vragen over dit privacybeleid of over de verwerking van gegevens kunt u contact met ons opnemen
+          via het bovenstaande e-mailadres.
+        </p>
+      </section>
+
+      <section id="doelgroep">
+        <h2>3. Voor wie is deze app?</h2>
+        <p>
+          Juf Julie is bedoeld voor kinderen van ongeveer 3 tot 8 jaar. De app mag alleen worden gebruikt
+          onder toezicht en met toestemming van een ouder of wettelijke voogd.
+        </p>
+        <p>
+          Bij de eerste start van de mobiele app vragen wij een ouder of voogd om dit privacybeleid te
+          lezen en expliciet akkoord te gaan voordat een kinderprofiel kan worden aangemaakt. Dit is onze
+          manier om <em>verifieerbare ouderlijke toestemming</em> te verkrijgen (AVG art. 8; COPPA).
+        </p>
+      </section>
+
+      <section id="gegevens">
+        <h2>4. Welke gegevens verwerken wij?</h2>
+        <p>Wij verzamelen alleen gegevens die nodig zijn voor het educatieve doel van de app:</p>
+
+        <h3>4.1 Gegevens over het kind (profiel)</h3>
+        <ul>
+          <li>Voornaam of roepnaam</li>
+          <li>Leeftijd of schoolgroep (groep 1–4)</li>
+          <li>Gekozen avatar (emoji)</li>
+          <li>Voortgangsgegevens: voltooide lessen, scores, streak, bloemen/punten en niveau</li>
+          <li>Optioneel: gegevens over executieve-functie-oefeningen (Denkspel) en gevoelens-/zonesoefeningen, indien de module is gebruikt</li>
+        </ul>
+
+        <h3>4.2 Gegevens over ouders / apparaat</h3>
+        <ul>
+          <li>Ouder-PIN (gehasht opgeslagen op het apparaat; niet in leesbare vorm)</li>
+          <li>Record van ouderlijke toestemming (versie, tijdstip — zonder naam)</li>
+          <li>Optioneel: voorkeuren in het ouderportaal (bijv. rustige modus, communicatievoorkeuren)</li>
+          <li>Optioneel: AI-tekenfeedback-toestemming (alleen indien expliciet ingeschakeld)</li>
+        </ul>
+
+        <h3>4.3 Gegevens die wij níet verzamelen</h3>
+        <ul>
+          <li>Geen e-mailadres of account van het kind</li>
+          <li>Geen locatiegegevens (GPS)</li>
+          <li>Geen contacten, foto's of microfoon-opnames van het kind</li>
+          <li>Geen profielen op sociale media</li>
+          <li>Geen advertentie-ID's of marketingprofielen</li>
+        </ul>
+
+        <h3>4.4 Tekeningen</h3>
+        <p>
+          Tekeningen die een kind maakt tijdens een les worden standaard <strong>alleen lokaal op het apparaat</strong>
+          getoond. Wij slaan tekeningen niet op onze servers op.
+        </p>
+        <p>
+          Alleen wanneer u als ouder <strong>expliciet AI-tekenfeedback</strong> inschakelt, kan een
+          afbeelding van de tekening (zonder naam of andere persoonsgegevens) tijdelijk naar onze server
+          worden gestuurd voor analyse. Zie <a href="#ai">sectie 7</a>.
+        </p>
+      </section>
+
+      <section id="opslag">
+        <h2>5. Waar worden gegevens opgeslagen?</h2>
+        <p>Juf Julie is beschikbaar als mobiele app en als webapp (PWA). De opslag verschilt per platform:</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Platform</th>
+              <th>Opslag</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Mobiele app</strong> (iOS/Android)</td>
+              <td>
+                Profiel- en voortgangsgegevens worden opgeslagen in de lokale opslag van uw apparaat
+                (AsyncStorage). Gegevens verlaten uw apparaat niet, behalve wanneer u AI-tekenfeedback
+                inschakelt of wanneer u zelf gegevens deelt (bijv. een rapport).
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Webapp / PWA</strong></td>
+              <td>
+                Profiel- en voortgangsgegevens worden opgeslagen in een beveiligde PostgreSQL-database
+                op onze server, gekoppeld aan uw browsersessie. Sommige voorkeuren (PIN, consent, AI-instellingen)
+                staan in de lokale opslag van uw browser (localStorage).
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="doeleinden">
+        <h2>6. Doeleinden en rechtsgrond</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Doel</th>
+              <th>Gegevens</th>
+              <th>Rechtsgrond (AVG)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Educatieve lessen en voortgang bijhouden</td>
+              <td>Naam, leeftijd/groep, scores, lessen</td>
+              <td>Toestemming ouder (art. 6 lid 1 onder a + art. 8)</td>
+            </tr>
+            <tr>
+              <td>Ouderportaal en PIN-beveiliging</td>
+              <td>Gehashte PIN, voortgangsrapportages</td>
+              <td>Toestemming ouder; gerechtvaardigd belang beveiliging</td>
+            </tr>
+            <tr>
+              <td>AI-tekenfeedback</td>
+              <td>Afbeelding tekening, anoniem kind-ID</td>
+              <td>Expliciete opt-in door ouder (art. 6 lid 1 onder a)</td>
+            </tr>
+            <tr>
+              <td>Spraakbegeleiding (TTS)</td>
+              <td>Les tekst (geen naam kind)</td>
+              <td>Uitvoering overeenkomst / toestemming ouder</td>
+            </tr>
+            <tr>
+              <td>Beveiliging en misbruikpreventie</td>
+              <td>IP-adres, rate limits (server)</td>
+              <td>Gerechtvaardigd belang (art. 6 lid 1 onder f)</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="ai">
+        <h2>7. AI-tekenfeedback (opt-in)</h2>
+        <div class="callout">
+          <strong>Standaard uitgeschakeld</strong>
+          AI-tekenfeedback is een optionele functie. Zonder uw expliciete toestemming wordt geen enkele
+          tekening naar een AI-dienst gestuurd.
+        </div>
+        <p>Wanneer u AI-tekenfeedback inschakelt in het ouderportaal:</p>
+        <ul>
+          <li>Wordt alleen een afbeelding van de tekening verstuurd — <strong>geen naam</strong> of andere persoonsgegevens van het kind</li>
+          <li>Wordt een anoniem kind-ID gebruikt voor rate limiting (maximaal 10 verzoeken per kind per dag)</li>
+          <li>Wordt de tekening verwerkt door <strong>OpenAI</strong> (Verenigde Staten) via onze API-server</li>
+          <li>Slagen wij tekeningen <strong>niet</strong> permanent op onze servers op</li>
+          <li>Kunt u de functie op elk moment uitschakelen; het consent-token wordt dan gewist</li>
+        </ul>
+        <p>
+          Zonder AI-toestemming ontvangt uw kind vooraf ingestelde, lokale aanmoediging — zonder dat gegevens
+          de app verlaten.
+        </p>
+      </section>
+
+      <section id="spraak">
+        <h2>8. Spraak en tekst-naar-spraak</h2>
+        <p>
+          Juf Julie spreekt lessen voor in het Nederlands. Hiervoor kan tekst (bijv. een letter-uitleg of
+          aanmoediging) naar onze server worden gestuurd om natuurlijke spraak te genereren.
+        </p>
+        <ul>
+          <li>De naam van uw kind wordt <strong>niet</strong> meegestuurd naar de spraakdienst</li>
+          <li>Wij gebruiken <strong>ElevenLabs</strong> voor neurale Nederlandse spraak via onze API-server</li>
+          <li>Bij storing of offline gebruik valt de app terug op <strong>lokale spraaksynthese</strong> op het apparaat (web: browser; mobiel: systeemstem)</li>
+          <li>Spraakverzoeken zijn rate-limited om misbruik te voorkomen</li>
+        </ul>
+      </section>
+
+      <section id="derden">
+        <h2>9. Delen met derden</h2>
+        <p>Wij verkopen geen persoonsgegevens. Wij delen gegevens alleen met verwerkers die ons helpen de app te laten werken:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Dienst</th>
+              <th>Doel</th>
+              <th>Gegevens</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Hosting / database</td>
+              <td>Webapp en API</td>
+              <td>Profiel- en voortgangsgegevens (web)</td>
+            </tr>
+            <tr>
+              <td>OpenAI</td>
+              <td>AI-tekenfeedback (opt-in)</td>
+              <td>Afbeelding tekening, geen naam</td>
+            </tr>
+            <tr>
+              <td>ElevenLabs</td>
+              <td>Text-to-speech</td>
+              <td>Lessentekst (geen kindnaam)</td>
+            </tr>
+            <tr>
+              <td>Apple / Google</td>
+              <td>App-distributie</td>
+              <td>Alleen wat nodig is voor de App Store / Play Store (buiten onze controle)</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          Met verwerkers sluiten wij verwerkersovereenkomsten of toepassen wij hun standaardvoorwaarden,
+          voor zover vereist onder de AVG.
+        </p>
+      </section>
+
+      <section id="geen-tracking">
+        <h2>10. Geen reclame of marketingtracking</h2>
+        <ul>
+          <li>Geen advertenties in de app</li>
+          <li>Geen Facebook Pixel, Google Analytics of vergelijkbare tracking voor marketing</li>
+          <li>Geen profiling voor commerciële doeleinden</li>
+          <li>Geen push-notificaties voor marketing (alleen optionele, door ouder gekozen in-app berichten)</li>
+        </ul>
+      </section>
+
+      <section id="bewaring">
+        <h2>11. Bewaartermijn</h2>
+        <ul>
+          <li>
+            <strong>Mobiele app:</strong> gegevens blijven op uw apparaat totdat u het kinderprofiel verwijdert
+            of de app deïnstalleert (en lokale opslag wist).
+          </li>
+          <li>
+            <strong>Webapp:</strong> gegevens blijven bewaard zolang uw account/profiel actief is. U kunt
+            alle gegevens verwijderen via <em>Instellingen → Data verwijderen</em> in het ouderportaal.
+          </li>
+          <li>
+            <strong>AI-tekenfeedback:</strong> wij slaan tekeningen niet op. Rate-limit tellers worden
+            periodiek gereset.
+          </li>
+          <li>
+            <strong>Toestemmingsrecords:</strong> worden lokaal bewaard zolang de app geïnstalleerd is,
+            zodat wij kunnen aantonen dat toestemming is gegeven (AVG art. 7 lid 1).
+          </li>
+        </ul>
+      </section>
+
+      <section id="beveiliging">
+        <h2>12. Beveiliging</h2>
+        <p>Wij nemen passende technische en organisatorische maatregelen, waaronder:</p>
+        <ul>
+          <li>PIN-beveiliging van het ouderportaal (gehashte opslag op mobiel)</li>
+          <li>Ouderlijke toegangspoort (rekensom) vóór gevoelige instellingen en externe links</li>
+          <li>AI-consent-tokens ondertekend met HMAC; verificatie op de server</li>
+          <li>Rate limiting op API-eindpunten</li>
+          <li>HTTPS voor alle servercommunicatie</li>
+          <li>Dataminimalisatie: geen kindnaam in AI-verzoeken</li>
+        </ul>
+        <p>
+          Geen enkele methode is 100% veilig. Meld beveiligingsproblemen via
+          <a href="mailto:privacy@juf-julie.nl">privacy@juf-julie.nl</a>.
+        </p>
+      </section>
+
+      <section id="rechten">
+        <h2>13. Uw rechten als ouder</h2>
+        <p>Onder de AVG heeft u (als ouder/voogd) de volgende rechten:</p>
+        <ul>
+          <li><strong>Inzage</strong> — welke gegevens over uw kind zijn opgeslagen</li>
+          <li><strong>Rectificatie</strong> — onjuiste gegevens laten corrigeren</li>
+          <li><strong>Verwijdering</strong> — gegevens laten wissen (“recht om vergeten te worden”)</li>
+          <li><strong>Beperking</strong> — verwerking tijdelijk stoppen</li>
+          <li><strong>Dataportabiliteit</strong> — gegevens in een gangbaar formaat ontvangen (waar van toepassing)</li>
+          <li><strong>Intrekken toestemming</strong> — op elk moment, zonder dat eerdere verwerking onrechtmatig wordt</li>
+          <li><strong>Bezwaar</strong> — tegen verwerking op grond van gerechtvaardigd belang</li>
+        </ul>
+        <p>
+          In de app kunt u gegevens direct verwijderen via het ouderportaal. Voor andere verzoeken:
+          <a href="mailto:privacy@juf-julie.nl">privacy@juf-julie.nl</a>. Wij reageren binnen 30 dagen.
+        </p>
+      </section>
+
+      <section id="kinderen">
+        <h2>14. Kinderen, COPPA en App Store Kids</h2>
+        <p>
+          Juf Julie is ontworpen voor jonge kinderen. Wij verzamelen niet bewust persoonsgegevens van
+          kinderen zonder ouderlijke toestemming.
+        </p>
+        <ul>
+          <li>Alleen ouders/voogden geven toestemming bij de eerste start (mobiel)</li>
+          <li>Kindgerichte functies vereisen geen registratie of e-mailadres</li>
+          <li>Geen chat met vreemden of user-generated content zichtbaar voor anderen</li>
+          <li>AI-functies zijn opt-in en standaard uitgeschakeld</li>
+          <li>De app voldoet aan de ontwerpprincipes van Apple's Kids Category en Google Play Families beleid</li>
+        </ul>
+        <p>
+          Als u denkt dat wij zonder uw toestemming gegevens van een kind hebben verzameld, neem dan
+          onmiddellijk contact op. Wij zullen deze gegevens zo snel mogelijk verwijderen.
+        </p>
+      </section>
+
+      <section id="doorgifte">
+        <h2>15. Internationale doorgifte</h2>
+        <p>
+          Onze verwerkers (waaronder OpenAI en ElevenLabs) kunnen gegevens verwerken in de Verenigde
+          Staten of andere landen buiten de Europese Economische Ruimte (EER).
+        </p>
+        <p>
+          Waar vereist, baseren wij doorgifte op passende waarborgen, zoals Standard Contractual Clauses (SCC's)
+          of vergelijkbare mechanismen onder de AVG hoofdstuk V.
+        </p>
+        <p>
+          AI-tekenfeedback verstuurt alleen gegevens wanneer u dit expliciet heeft ingeschakeld.
+        </p>
+      </section>
+
+      <section id="cookies">
+        <h2>16. Cookies en lokale opslag (web)</h2>
+        <p>
+          De webapp gebruikt functionele cookies en lokale opslag (localStorage) die noodzakelijk zijn
+          voor het laten werken van de app — bijvoorbeeld sessie-identificatie, ouder-PIN en consent-voorkeuren.
+        </p>
+        <p>
+          Wij gebruiken <strong>geen</strong> trackingcookies voor advertenties of analytics.
+          Er is geen cookiebanner nodig voor strikt noodzakelijke, functionele opslag.
+        </p>
+      </section>
+
+      <section id="wijzigingen">
+        <h2>17. Wijzigingen</h2>
+        <p>
+          Wij kunnen dit privacybeleid bijwerken wanneer de app of wetgeving verandert. Bij wezenlijke
+          wijzigingen vragen wij opnieuw om ouderlijke toestemming in de app (via een nieuwe consent-versie).
+        </p>
+        <p>
+          De actuele versie staat altijd op deze pagina. Versienummer en datum staan bovenaan.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>18. Contact en klachten</h2>
+        <p>
+          <strong>Contact:</strong>
+          <a href="mailto:privacy@juf-julie.nl">privacy@juf-julie.nl</a>
+        </p>
+        <p>
+          <strong>Klacht bij toezichthouder:</strong> u heeft het recht een klacht in te dienen bij de
+          Autoriteit Persoonsgegevens (AP):
+          <a href="https://autoriteitpersoonsgegevens.nl" rel="noopener noreferrer" target="_blank">autoriteitpersoonsgegevens.nl</a>
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2026 Juf Julie · Dit privacybeleid is onderdeel van de Juf Julie educatieve app.</p>
+  </footer>
+</body>
+</html>
